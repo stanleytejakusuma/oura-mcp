@@ -1,8 +1,10 @@
-# oura-mcp
+# ring-mcp
 
 An [MCP](https://modelcontextprotocol.io) server for your [Oura Ring](https://ouraring.com) data. It exposes sleep, readiness, and activity from the official Oura v2 API as clean tools, so any MCP-capable assistant can reason about your recovery — not just chart it.
 
-Bring your own token. Nothing is stored, proxied, or logged.
+Bring your own credentials. Nothing is stored, proxied, or logged.
+
+Not affiliated with or endorsed by Oura Health Oy.
 
 ## Tools
 
@@ -16,12 +18,12 @@ All tools accept optional `start_date` / `end_date` (`YYYY-MM-DD`). Defaults: ye
 
 ## Setup
 
-1. Get a personal access token: <https://cloud.ouraring.com/personal-access-tokens>
+1. Get an API token. Oura now issues credentials through OAuth2 apps in the [developer portal](https://developer.ouraring.com) — register a personal app and mint an access token for your own account. (Legacy personal access tokens still work if you have one from before the December 2025 deprecation.)
 2. Install and build:
 
 ```sh
-git clone https://github.com/stanleytejakusuma/oura-mcp
-cd oura-mcp
+git clone https://github.com/stanleytejakusuma/ring-mcp
+cd ring-mcp
 npm install
 npm run build
 ```
@@ -33,8 +35,8 @@ npm run build
   "mcpServers": {
     "oura": {
       "command": "node",
-      "args": ["/path/to/oura-mcp/dist/index.js"],
-      "env": { "OURA_TOKEN": "your-personal-access-token" }
+      "args": ["/path/to/ring-mcp/dist/index.js"],
+      "env": { "OURA_TOKEN": "your-api-token" }
     }
   }
 }

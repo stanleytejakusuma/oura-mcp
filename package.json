@@ -1,5 +1,5 @@
 {
-  "name": "oura-mcp",
+  "name": "ring-mcp",
   "version": "0.1.0",
   "description": "MCP server for Oura Ring data — sleep, readiness, and activity over the official v2 API",
   "license": "MIT",

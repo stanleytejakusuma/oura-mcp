@@ -6,7 +6,7 @@
   "author": "Stanley Tejakusuma",
   "type": "module",
   "bin": {
-    "oura-mcp": "dist/index.js"
+    "ring-mcp": "dist/index.js"
   },
   "files": [
     "dist"

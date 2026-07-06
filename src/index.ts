@@ -9,7 +9,7 @@ const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 const token = process.env.OURA_TOKEN;
 if (!token) {
   console.error(
-    'oura-mcp: missing OURA_TOKEN environment variable.\n' +
+    'ring-mcp: missing OURA_TOKEN environment variable.\n' +
       'Create a personal access token at https://cloud.ouraring.com/personal-access-tokens ' +
       'and export it as OURA_TOKEN.',
   );
@@ -88,7 +88,7 @@ const pickActivity = (d: Day) => ({
   contributors: d.contributors,
 });
 
-const server = new McpServer({ name: 'oura-mcp', version: '0.1.0' });
+const server = new McpServer({ name: 'ring-mcp', version: '0.1.0' });
 
 function toolResult(data: unknown) {
   return { content: [{ type: 'text' as const, text: JSON.stringify(data, null, 2) }] };
